@@ -1,0 +1,6 @@
+playwright
+flask
+streamlit
+pypdf2
+xmltodict
+pandas
