@@ -27,7 +27,7 @@ def log_processamento(orig, dest, status, tipo_arq, msg):
 
     data_hora = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
 
-    cursor.execute('''
+    init_cursor.execute('''
         insert into monitoramento (arquivo_orig, arquivo_dest, data_hora, status, tipo_arquivo, mensagem)
         values (?, ?, ?, ?, ?, ?)
     ''', (orig, dest, data_hora, status, tipo_arq, msg))
